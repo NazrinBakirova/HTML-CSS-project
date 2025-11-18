@@ -1,0 +1,821 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 320px;
+    font-family: "Poppins", sans-serif;
+}
+html{
+    font-size: 10px;
+    
+}
+ul{
+    list-style: none;
+}
+ li a{
+
+    text-decoration: none;
+    color: black;
+}
+
+.table{
+    width: 300px;
+    margin: 0 auto;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+}
+.table_items{
+    margin:  0 auto;
+}
+/* Header mobile ---------------------------------------------*/
+.table_header{
+    width: 300px;
+}
+.table_header_items{
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 1rem;
+    
+}
+.table_header_items_banner img{
+    width: 70px;
+    height: 20px;
+}
+.table_header_items_menu_list{
+    display: none;
+}
+.table_header_items_btn{
+    display: none;
+}
+/* header computer-------------------------------------------- */
+@media screen and (min-width: 321px) {
+    main{
+        width: 1631.43px;
+
+    }
+    .table{
+    width: 1500px;
+    display: flex;
+    justify-content: space-around;
+}
+    .table_header{
+    width: 1400px;
+    padding: 10px 0;
+}
+.table_header_items_banner img{
+    width: 110px;
+    height: 30px;
+}
+   .table_header_items_menu_list{
+    display: contents;
+    display: flex;
+    gap: 35px;
+}
+.table_header_items_menu_list_item{
+    
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+ color: #263238;
+ cursor: pointer;
+}
+.table_header_items_menu img {
+    display: none;
+}
+.table_header_items_btn{
+    display: contents;
+    
+}
+.table_header_items_btn button{
+
+width: 220px;
+height: 70px;
+border-radius: 5px;
+border: 2px solid #263238;
+   
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+background: none;
+line-height: 100%;
+letter-spacing: 0%;
+cursor: pointer;
+
+}
+}
+
+/* middle table (Learn English) mobile*/
+
+.mid_table{
+    width: 299px;
+  height: max-content;
+}
+.mid_table_items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.mid_table_items_info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.mid_table_items_title{
+    width: 220px;
+    height: max-content;
+font-weight: 600;
+font-size: 2.4rem;
+line-height: 36px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.mid_table_items_description{
+    height: 63px;
+   line-height: 18px;
+font-weight: 400;
+font-size: 1.4rem;
+
+letter-spacing: 0%;
+text-align: center;
+width: 270px;
+color: #8F95A5;
+}
+.mid_table_items_btn button{
+    width: 289px;
+    height: 60px;
+    border-radius: 5px;
+    background-color: #263238;
+    color: white;
+  border: none;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+cursor: pointer;
+}
+@media screen and (min-width: 321px){
+    .mid_table{
+     width: 1400px;
+}
+.mid_table_items{
+   flex-direction: row-reverse;
+}
+.mid_table_items_banner img{
+    width: 661px;
+    height: 661px;
+}
+.mid_table_items_info{
+  height: 661px;
+    align-items: flex-start;
+    gap: 25px;
+    width: 632px;
+    height: max-content;
+}
+.mid_table_items_title{
+     text-align: left;
+    width: 386px;
+    height: 240px;
+font-weight: 600;
+font-size: 64px;
+line-height: 80px;
+letter-spacing: 0%;
+  
+}
+.mid_table_items_description{
+    height: 103px;
+font-size: 3.2rem;
+line-height: 40px;
+letter-spacing: 2%;
+text-align: left;
+width: 632px;
+}
+.mid_table_items_btn {
+    padding-top: 40px;
+}
+.mid_table_items_btn button{
+    width: 438px;
+    height: 118px;
+    border-radius: 15px;
+font-weight: 400;
+font-size: 3.6rem;
+
+}
+}
+
+/* skills table mobile */
+
+.skills_table{
+    width: 299px;
+    height: max-content;
+    padding-top: 70px;
+}
+.skills_table_items{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 40px;
+}
+
+.skills_table_items_title{
+font-weight: 600;
+font-size: 2rem;
+line-height: 80px;
+letter-spacing: 0%;
+}
+
+.skills_table_items_cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.skills_table_items_card{
+ width: 290px;
+ height: 473px;
+ background-color: #F5F5F5;
+ border-radius: 5px;
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+ padding-left: 20px;
+ text-align: left;
+ justify-content: space-evenly;
+}
+.skills_table_items_card_banner{
+    margin: 0 auto;
+    width: max-content;
+ height: max-content;
+}
+.skills_table_items_card:first-of-type {
+  height: 600px;
+}
+.skill_table_items_card_title{
+font-weight: 600;
+font-size: 1.8rem;
+line-height: 30px;
+letter-spacing: 0%;
+color: #263238;
+}
+.skill_table_items_card_description{
+ display: flex;
+ flex-direction: column;
+ gap: 20px;
+font-weight: 400;
+font-size: 1.4rem;
+line-height: 20px;
+letter-spacing: 0%;
+color: #8F95A5;
+width: 260px;
+}
+.skill_table_items_card_btn button{
+ width: 178px;
+height: 50px;
+border-radius: 5px;
+opacity: 1;
+background-color: #263238;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+/* skill table for comp */
+
+@media screen and (min-width: 321px) {
+    .skills_table{
+     width: 1400px;
+    }
+    .skills_table_items_cards{
+         display: grid;
+          grid-template-columns: 435px 434px 435px;
+         height: 894px;
+    }
+    .skills_table_items_card{
+        width: 435px;
+        height: 531px;
+    }
+    .skills_table_items_card:first-of-type {
+        height: 894px;
+       grid-column: 1;
+       grid-row: 1 / span 2;
+    }
+    .skills_table_items_card:last-of-type{
+          width: auto;
+          grid-column: 2 / span 2;
+          flex-direction: row-reverse;
+          height: 343px;
+          align-items: center;
+        justify-content: space-between;
+       
+    }
+    .skill_table_items_card_info{
+       
+        padding-left: 20px;
+    }
+.skills_table_items_card:nth-of-type(1) img {
+    width: 390px;
+}
+
+
+.skills_table_items_card:nth-of-type(2) img {
+    width: 293px;
+}
+
+
+.skills_table_items_card:nth-of-type(3) img {
+    width: 373px;
+   
+}
+
+.skills_table_items_card:last-of-type img {
+    width: 382px;
+  height: 255px;
+ 
+}
+
+.skill_table_items_card_info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.skill_table_items_card_title{
+    font-size: 3rem;
+}
+.skill_table_items_card_description{
+    font-size: 1.6rem;
+}
+.skill_table_items_card_btn button{
+    width: 230px;
+  height: 60px;
+  font-size: 1.8rem;
+}
+}
+
+
+
+/* About Us table for phone */
+
+.about_table{
+    padding: 50px 0;
+    width: 283px;
+}
+.about_table_items{
+    display: flex;
+    flex-direction: column;
+   gap: 20px;
+   text-align: center;
+}
+.about_table_title{
+font-weight: 600;
+font-size: 2.4rem;
+line-height: 80px;
+letter-spacing: 0%;
+}
+.about_table_info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.about_table_description{
+font-weight: 400;
+font-size: 1.3rem;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: center;
+color: #8F95A5;
+}
+.about_table_info_cards{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   
+}
+
+.num{
+font-weight: 600;
+font-size: 2.4rem;
+line-height: 50px;
+letter-spacing: 0%;
+color: #2A3246;
+}
+.title{
+font-weight: 400;
+font-size: 1.5rem;
+line-height: 100%;
+letter-spacing: 0%;
+color: #8F95A5;
+}
+.about_table_title_laptop {
+    display: none;
+}
+/* about us table for laptop */
+@media screen and (min-width: 321px){
+    .about_table{
+    padding: 50px 0;
+    width: 1400px;
+      padding-top: 30vh;
+}
+
+.about_table_items{
+    width: 1400px;
+   text-align: left;
+ 
+}
+.about_table_title_laptop {
+    display: contents;
+    font-weight: 600;
+font-size: 4.8rem;
+line-height: 80px;
+letter-spacing: 0%;
+  width: max-content;
+
+  
+}
+.about_table_title{
+  display: none;
+}
+.about_table_info_content{
+    display: flex;
+    flex-direction: row-reverse;
+   justify-content: space-between;
+}
+.about_table_banner img{
+width: 500px;
+}
+
+.about_table_info {
+  padding-top: 30px;  
+}
+ .about_table_description{
+    width: 625px;
+font-weight: 400;
+font-size: 2.2rem;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: left;
+color: #8F95A5;
+}
+.about_table_info_cards{
+    flex-direction: row;
+     justify-content: space-around;
+     text-align: center;
+}
+
+.num{
+font-weight: 600;
+font-size: 4.8rem;
+line-height: 80px;
+letter-spacing: 0%;
+color: #2A3246;
+}
+.title{
+font-weight: 400;
+font-size: 2rem;
+line-height: 100%;
+letter-spacing: 0%;
+color: #8F95A5;
+}
+
+}
+
+/* pricing table for phone */
+
+.pricing_table{
+    width: 248px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 60px;
+}
+.pricing_table_title{
+font-weight: 600;
+font-size: 2.4rem;
+line-height: 80px;
+letter-spacing: 0%;
+}
+
+.pricing_cards{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.pricing_card {
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+}
+.pricing_card_title{
+font-weight: 600;
+font-size: 1.8rem;
+line-height: 28px;
+letter-spacing: 0%;
+color: #263238;
+}
+
+
+.pricing_card_description{
+font-weight: 400;
+font-size: 1.3rem;
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+color: #8F95A5;
+
+}
+
+.pricing_card_price button{
+    width: 170px;
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    gap: 10px;
+    border: none;
+    background-color: #EEEEEE;
+    border-radius: 5px;
+}
+
+
+.pricing_card_price button b{
+font-weight: 400;
+font-size: 1.8rem;
+line-height: 100%;
+letter-spacing: 0%;
+color: #263238;
+}
+
+.pricing_card_price button p{
+font-weight: 400;
+font-size: 1.4rem;
+line-height: 100%;
+letter-spacing: 0%;
+color: #546269;
+}
+
+/* pricing for laptop */
+
+@media screen and (min-width: 321px){
+    .pricing_table{
+    width: 1400px;
+}
+.pricing_table_title{
+font-weight: 600;
+font-size: 4.8rem;
+line-height: 80px;
+letter-spacing: 0%;
+}
+.pricing_cards{
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 1400px;
+}
+.pricing_card {
+   text-align: left;
+   align-items: flex-start;
+}
+.pricing_card:nth-child(1) img{
+width: 311px;
+}
+.pricing_card:nth-child(2) img{
+width: 391px;
+height: 283px;
+}
+.pricing_card:nth-child(3) img{
+width: 340px;
+}
+.pricing_card_title{
+font-weight: 600;
+font-size: 2.5rem;
+line-height: 48px;
+letter-spacing: 0%;
+}
+.pricing_card_description{
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: left;
+}
+.pricing_card_price button{
+    width: 210px;
+    height: 45px;
+}
+.pricing_card_price button b{
+font-size: 3rem;
+}
+.pricing_card_price button p{
+font-size: 1.8rem;
+}
+}
+
+
+/* contact table for phone */
+
+.contact_table{
+    width: 280px;
+    padding: 20vh 0;
+    margin: 0 auto;
+}
+.contact_table_items{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+}
+
+.contact_table_title{
+font-weight: 600;
+font-size: 2.4rem;
+line-height: 80px;
+letter-spacing: 0%;
+padding-bottom: 20px;
+}
+
+.contact_table_content{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.contact_table_dec{
+font-weight: 400;
+font-size: 1.4rem;
+line-height: 20px;
+letter-spacing: 0%;
+text-align: center;
+color: #8F95A5;
+padding-bottom: 30px;
+width: 250px;
+
+}
+.contact_table_input{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 291px;
+     height: 140px;
+}
+
+.contact_table_input input{
+height: 60px;
+padding-left: 30px;
+border: 1px solid #8F95A5;
+border-radius: 5px;
+color: #8F95A5;
+}
+.contact_table_input_btn button{
+    width: 290px;
+    height: 60px;
+    color: white;
+    border-radius: 5px;
+    background-color: #263238;
+    border: none;
+font-weight: 500;
+font-size: 1.4rem;
+line-height: 100%;
+letter-spacing: 2%;
+
+}
+.contact_table_title_laptop{
+    display: none;
+}
+/* contact table for laptop */
+
+@media screen and (min-width: 321px) {
+
+    .contact_table{
+    width: 1400px;
+}
+.contact_table_items{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.contact_table_title{
+display: none;
+}
+
+.contact_table_img img{
+    width: 477px;
+    height: 429px;
+}
+
+.contact_table_content{
+    width: 776px;
+    text-align: left;
+    gap: 30px;
+    align-items: start;
+}
+.contact_table_title_laptop{
+    display: contents;
+font-weight: 600;
+font-size: 4.8rem;
+line-height: 80px;
+letter-spacing: 0%;
+
+}
+.contact_table_dec{
+font-weight: 400;
+font-size: 2rem;
+line-height: 25px;
+letter-spacing: 0%;
+width: 710px;
+text-align: left;
+
+}
+.contact_table_input{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    width: 770px;
+    height: 80px;
+}
+
+.contact_table_input input{
+height: 80px;
+width: 400px;
+border-radius: 10px;
+}
+.contact_table_input_btn button{
+    width: 254px;
+    height: 80px;
+    border-radius: 10px;
+font-size: 2rem;
+ cursor: pointer;
+}
+}
+
+.table_line{
+    margin: 0 auto;
+}
+
+@media screen and (min-width: 321px) {
+
+.table_line img{
+    width: 1400px;
+}
+}
+
+/* footer for phone */
+
+.table_footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+    gap: 20px;
+}
+.footer_label img{
+    width: 70px;
+    height: 20px;
+}
+.footer_text{
+font-weight: 500;
+font-style: Medium;
+font-size: 1.1rem;
+line-height: 100%;
+letter-spacing: 0%;
+color: #8F95A5;
+}
+
+/* footer for laptop */
+
+@media screen and (min-width: 321px) {
+.table_footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+    gap: 20px;
+}
+.footer_label img{
+    width: 100px;
+    height: 30px;
+}
+.footer_text{
+font-weight: 400;
+font-size: 2.4rem;
+
+}
+
+}
